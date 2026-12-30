@@ -13,6 +13,11 @@ Not photorealism-first, but plausible miniature illusion-first — see
 image-staging / illusion tool, not a measurement or reconstruction tool;
 the final judge is the quality of the illusion.
 
+Depth is likewise relative, not metric — see
+[docs/relative-far-thresholds.md](docs/relative-far-thresholds.md).
+Far-threshold controls are unitless, and no baseline entry is required
+for normal use.
+
 ## PoC scripts (`poc/`)
 
 | script | purpose | issue |
