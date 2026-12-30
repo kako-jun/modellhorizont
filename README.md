@@ -6,6 +6,13 @@ an AI-generated sky / mountains / cityscape — turning a desk into a believable
 
 Status: PoC stage. Issues #1–#12 track the design.
 
+## Philosophy
+
+Not photorealism-first, but plausible miniature illusion-first — see
+[docs/philosophy.md](docs/philosophy.md). modellhorizont is an
+image-staging / illusion tool, not a measurement or reconstruction tool;
+the final judge is the quality of the illusion.
+
 ## PoC scripts (`poc/`)
 
 | script | purpose | issue |
