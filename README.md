@@ -1,5 +1,10 @@
 # modellhorizont
 
+<p>
+  <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-600bf78a&format=image&theme=github" alt="Visitors" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-600bf78a&format=image" alt="Welcome" align="middle"></a>
+</p>
+
 Virtualize the *horizon* of model layouts (railroad / gunpla / diorama / architectural models).
 Take a static model scene, separate the foreground from far background, and replace the far with
 an AI-generated sky / mountains / cityscape — turning a desk into a believable horizon line.
