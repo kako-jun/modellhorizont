@@ -1,8 +1,14 @@
 # modellhorizont
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-600bf78a&format=image&theme=github" alt="Visitors" align="middle"></a>
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-600bf78a&format=image" alt="Welcome" align="middle"></a>
+</p>
+
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/mint.webp" width="160" alt="Contributions welcome! (idle-agent-hub)"></a>
 </p>
 
 Virtualize the *horizon* of model layouts (railroad / gunpla / diorama / architectural models).
@@ -45,3 +51,25 @@ If you are behind a TLS-intercepting proxy, point both
 `SSL_CERT_FILE` and `REQUESTS_CA_BUNDLE` at a CA bundle that includes
 the proxy's root certificate before running. On a clean home network
 no extra setup is needed.
+
+## Documentation
+
+- [Philosophy](docs/philosophy.md)
+- [Relative far thresholds](docs/relative-far-thresholds.md)
+
+## Contributing
+
+Issues and pull requests are welcome. Contributions are accepted under the MIT License.
+
+## Author
+
+kako-jun
+
+- https://llll-ll.com
+- https://github.com/kako-jun
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+Third-party materials (code, fonts, images, data) remain under their own licenses.
